@@ -31,7 +31,7 @@ This project helps developers debug code faster and learn from their mistakes.
 ---
 
 ## 📸 Preview
-![App Screenshot](screenshot.png)
+![App Screenshot](codedebugai.png)
 
 ---
 
